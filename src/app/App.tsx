@@ -76,7 +76,7 @@ export default function App() {
           onSectionChange={setActiveSection}
         />
         
-        <main className="pt-24 pb-12 px-4 flex-grow flex flex-col">
+        <main className="pt-8 pb-24 sm:pt-24 sm:pb-12 px-4 flex-grow flex flex-col">
           <AnimatePresence mode="wait" custom={direction}>
             <motion.div
               key={activeSection}

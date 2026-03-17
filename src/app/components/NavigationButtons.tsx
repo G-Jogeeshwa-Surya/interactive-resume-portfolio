@@ -19,9 +19,9 @@ const navItems: { id: Section; label: string; icon: React.ElementType }[] = [
 
 export function NavigationButtons({ activeSection, onSectionChange }: NavigationButtonsProps) {
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-black/40 backdrop-blur-xl border-b border-white/10">
-      <div className="max-w-7xl mx-auto px-4 py-4">
-        <div className="flex flex-wrap justify-center gap-4">
+    <nav className="fixed bottom-0 sm:bottom-auto sm:top-0 left-0 right-0 z-50 bg-black/40 backdrop-blur-xl border-t sm:border-t-0 sm:border-b border-white/10">
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 py-3 sm:py-4">
+        <div className="flex overflow-x-auto sm:flex-wrap justify-start sm:justify-center gap-2 sm:gap-4 pb-1 sm:pb-0 items-center [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
           {navItems.map((item) => {
             const Icon = item.icon;
             const isActive = activeSection === item.id;
